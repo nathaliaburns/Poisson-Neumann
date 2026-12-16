@@ -1,0 +1,86 @@
+==== Método Ponto Fixo - Discretização Nodal ====
+	Calculando Jacobi-Neumann Relaxado
+		Tolerância =  1e-15
+ ===============================================================
+
+N = 10 	 h = 1.00000000e-01
+Soma ponderada do rhs = -1.316483709594e-03
+Ponto u[0][0] = 0.000000000000e+00
+Erro iterativo = 9.992007221626e-16
+
+RMS em todos os nos = 2.364315987809e-03
+Diferenca media = -2.201971712692e-03
+RMS depois de descontar a diferenca media = 8.609939992296e-04
+
+Tempo de CPU = 0.059 s
+O método de Jacobi convergiu em 24030 iterações.
+ ===============================================================
+
+N = 20 	 h = 5.00000000e-02
+Soma ponderada do rhs = -3.291209151538e-04
+Ponto u[0][0] = 0.000000000000e+00
+Erro iterativo = 9.992007221626e-16
+
+RMS em todos os nos = 7.255692435269e-04
+Diferenca media = -6.961858755240e-04
+RMS depois de descontar a diferenca media = 2.043916678169e-04
+
+Tempo de CPU = 0.588 s
+O método de Jacobi convergiu em 109589 iterações.
+ ===============================================================
+
+N = 40 	 h = 2.50000000e-02
+Soma ponderada do rhs = -8.228022859792e-05
+Ponto u[0][0] = 0.000000000000e+00
+Erro iterativo = 8.881784197001e-16
+
+RMS em todos os nos = 2.161742594168e-04
+Diferenca media = -2.104015004047e-04
+RMS depois de descontar a diferenca media = 4.962377516721e-05
+
+Tempo de CPU = 9.936 s
+O método de Jacobi convergiu em 485753 iterações.
+ ===============================================================
+
+N = 80 	 h = 1.25000000e-02
+Soma ponderada do rhs = -2.057005714590e-05
+Ponto u[0][0] = 0.000000000000e+00
+Erro iterativo = 8.881784197001e-16
+
+RMS em todos os nos = 6.287950592519e-05
+Diferenca media = -6.168151231344e-05
+RMS depois de descontar a diferenca media = 1.221569908449e-05
+
+Tempo de CPU = 217.484 s
+O método de Jacobi convergiu em 2093537 iterações.
+ ===============================================================
+
+N = 160 	 h = 6.25000000e-03
+Soma ponderada do rhs = -5.142514286533e-06
+Ponto u[0][0] = 0.000000000000e+00
+Erro iterativo = 8.881784197001e-16
+
+RMS em todos os nos = 1.794774302562e-05
+Diferenca media = -1.769013214791e-05
+RMS depois de descontar a diferenca media = 3.029967706574e-06
+
+Tempo de CPU = 3204.944 s
+O método de Jacobi convergiu em 8898392 iterações.
+ ===============================================================
+
+ESTUDO DA ORDEM DE CONVERGENCIA
+
+       N                  h           Erro RMS        Ordem
+------------------------------------------------------------
+      10 1.000000000000e-01 8.609939992296e-04            -
+      20 5.000000000000e-02 2.043916678169e-04     2.074667
+      40 2.500000000000e-02 4.962377516721e-05     2.042233
+      80 1.250000000000e-02 1.221569908449e-05     2.022295
+     160 6.250000000000e-03 3.029967706574e-06     2.011362
+
+Arquivos gerados com sucesso:
+  h_erro.dat
+  ordem_convergencia.dat
+
+Tempo total de execução = 00 h 57 min 20 s
+
